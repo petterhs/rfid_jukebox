@@ -1,6 +1,6 @@
 substitutions:
   name: rfid-jukebox
-  friendly_name: Owlblox 
+  friendly_name: Owlbox
   task_stack_in_psram: "true" # important to disable this for non-S3 model
   pn532_sclk: GPIO12 # Louder ESP32  - CLK
   pn532_miso: GPIO13 # Louder ESP32  - MISO
@@ -60,11 +60,6 @@ wifi:
 #    ssid: "$name Hotspot"
 #    password: !secret esphome_ap_password
   power_save_mode: none   # lowers latency/jitter for streaming
-  manual_ip:
-    static_ip: 192.168.1.160
-    gateway: 192.168.1.1
-    subnet: 255.255.255.0
-    dns1: 192.168.1.1
 
 captive_portal:
 

@@ -1,0 +1,14 @@
+# Nix / direnv
+.direnv/
+result
+result-*
+
+# ESPHome
+.esphome/
+esphome/secrets.yaml
+*.pyc
+__pycache__/
+
+# Editor
+.vscode/
+.idea/
